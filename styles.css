@@ -983,6 +983,30 @@ body:not(.surreal-on) .hero-bg-flow {
   color: var(--subtle);
 }
 
+.footer-credit {
+  margin: 14px 0 0;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: rgba(245, 242, 235, 0.86);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(227, 213, 184, 0.24);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.footer-credit strong {
+  color: var(--gold);
+  font-weight: 800;
+}
+
+.footer-credit .heart {
+  display: inline-block;
+  margin: 0 2px;
+}
+
 .surreal-pill {
   position: fixed;
   right: 16px;
