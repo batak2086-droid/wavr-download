@@ -173,7 +173,7 @@
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'wavr — Download for Android (v2.6.0)',
+          title: 'wavr — Download for Android (v2.7.0)',
           text: 'Download wavr Android APK — 320kbps full Indian & global songs, true offline downloads & synced lyrics.',
           url,
         });
@@ -196,7 +196,7 @@
 
   document.querySelectorAll('[data-download-trigger]').forEach((el) => {
     el.addEventListener('click', () => {
-      showToast('Downloading wavr-v2.6.apk (497 KB)...');
+      showToast('Downloading wavr-v2.7.apk (501 KB)...');
     });
   });
 })();
